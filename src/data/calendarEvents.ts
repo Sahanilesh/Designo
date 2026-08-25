@@ -1,0 +1,58 @@
+import { CalendarEvent } from "@/types";
+
+export const initialCalendarEvents: CalendarEvent[] = [
+  {
+    id: "evt-1",
+    title: "UX Design Live Lecture",
+    date: "2026-08-25",
+    time: "02:00 PM - 03:00 PM",
+    type: "class",
+    courseName: "User Experience (UX) Design",
+    description: "Interactive session covering mobile layout patterns and micro-interactions.",
+  },
+  {
+    id: "evt-2",
+    title: "Branding Workshop",
+    date: "2026-08-25",
+    time: "04:30 PM - 05:30 PM",
+    type: "class",
+    courseName: "Visual Design and Branding",
+    description: "Hands-on typography scale construction in Figma.",
+  },
+  {
+    id: "evt-3",
+    title: "Wireframes & User Flows Due",
+    date: "2026-08-27",
+    time: "11:59 PM",
+    type: "assignment",
+    courseName: "User Experience (UX) Design",
+    description: "Submission deadline for 5 screen interactive user flow.",
+  },
+  {
+    id: "evt-4",
+    title: "1:1 Mentorship with Sophia",
+    date: "2026-08-28",
+    time: "03:00 PM - 03:45 PM",
+    type: "mentorship",
+    courseName: "User Experience (UX) Design",
+    description: "Portfolio review and critique on Case Study 1.",
+  },
+  {
+    id: "evt-5",
+    title: "Mid-Term UX Architecture Exam",
+    date: "2026-09-02",
+    time: "10:00 AM - 12:00 PM",
+    type: "exam",
+    courseName: "User Experience (UX) Design",
+    description: "Comprehensive 40-question practical assessment on research & IA.",
+  },
+  {
+    id: "evt-6",
+    title: "Frontend React State Masterclass",
+    date: "2026-09-05",
+    time: "05:00 PM - 06:30 PM",
+    type: "class",
+    courseName: "Frontend Development with React",
+    description: "Zustand vs React Context vs Server State deep comparison.",
+  },
+];
