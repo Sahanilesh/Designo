@@ -129,4 +129,3 @@ The application is structured for 1-click zero-config deployment to **Vercel**:
 1. Push the code to a GitHub repository.
 2. Import the project on [vercel.com](https://vercel.com).
 3. Framework preset will automatically detect **Next.js**.
-4. Click **Deploy**.
